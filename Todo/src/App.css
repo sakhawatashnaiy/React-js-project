@@ -1,0 +1,149 @@
+body {
+  background: linear-gradient(135deg, #0ccde3, #2214e988);
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 40px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.todo-container {
+  background: white;
+  max-width: 480px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(225, 62, 62, 0.15);
+  transition: 0.3s;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.input-container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.input-container input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+}
+
+button {
+  margin-left: 10px;
+  background-color: #4caf50;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #43a047;
+}
+
+.update-btn {
+  background-color: #2196f3;
+}
+
+.update-btn:hover {
+  background-color: #1976d2;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  background: #f1f8e9;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  color: #2e7d32;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border-left: 5px solid #4caf50;
+  transition: 0.3s;
+}
+
+.task-list li.completed {
+  background: #f0f0f0;
+  border-left: 5px solid #9e9e9e;
+}
+
+.task-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.task-info small {
+  font-size: 12px;
+  color: #888;
+}
+
+.edit-btn {
+  background-color: #ffc107;
+}
+
+.edit-btn:hover {
+  background-color: #ffb300;
+}
+
+.delete-btn {
+  background-color: #f44336;
+}
+
+.delete-btn:hover {
+  background-color: #d32f2f;
+}
+
+.clear-btn {
+  margin-top: 15px;
+  background-color: #f44336;
+  padding: 10px 20px;
+}
+
+.clear-btn:hover {
+  background-color: #c62828;
+}
+
+.no-task {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+}
